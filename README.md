@@ -58,7 +58,7 @@ The application stores book records in a file named `books.txt`.
 
 ## Author
 
-[Your Name]
+Fahad Abbasi
 
 ## Project Type
 
